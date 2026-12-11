@@ -8,6 +8,9 @@ On Fiverr, where I've been selling since 2020, I have a 4.9 rating from 58 clien
 
 ## Samples
 
+### Partner with the business next door
+![Partner with the business next door](samples/day39-infographic.png)
+
 ### Design for scrollers
 ![Design for scrollers](samples/day38-infographic.png)
 
