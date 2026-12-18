@@ -1,8 +1,8 @@
-# Social media design samples
+# Social Media Design Samples
 
-Hi, I'm Riazul Islam Rony. I'm a digital marketer from Madaripur, Bangladesh, and I've been freelancing since 2016. I design social media infographics and write email campaigns for small businesses.
+Hi, I'm Riazul Islam Rony. I'm a digital marketer from Madaripur, Bangladesh, and I've been freelancing since 2019.
 
-These are infographics I designed and published on my LinkedIn as part of a daily marketing tips series. Each one covers a practical idea for getting more customers.
+These are infographics I designed and published on my LinkedIn as part of a daily marketing tips series for small businesses. I design in Canva. Each post is built around a practical tip, a real statistic with its source named on the image, and a simple example.
 
 On Fiverr, where I've been selling since 2020, I have a 4.9 rating from 58 client reviews.
 
@@ -94,3 +94,48 @@ On Fiverr, where I've been selling since 2020, I have a 4.9 rating from 58 clien
 
 ### A routine that sticks
 ![A routine that sticks](samples/day13-infographic.png)
+
+### Pick one, it shapes next month
+![Pick one, it shapes next month](samples/day12-infographic.png)
+
+### 1 review, 3 posts
+![1 review, 3 posts](samples/day11-infographic.png)
+
+### 5 slides, one job each
+![5 slides, one job each](samples/day10-infographic.png)
+
+### 5 email formulas, pick one
+![5 email formulas, pick one](samples/day9-infographic.png)
+
+### Keyword, benefit, brand
+![Keyword, benefit, brand](samples/day8-infographic.png)
+
+### One window for posting
+![One window for posting](samples/day7-infographic.png)
+
+### A system has 3 working parts
+![A system has 3 working parts](samples/day6-infographic.png)
+
+### Consistency wins
+![Consistency wins](samples/day5-infographic.png)
+
+### Ask for a review
+![Ask for a review](samples/day4-infographic.png)
+
+### The 3 basics of a good post
+![The 3 basics of a good post](samples/day3-infographic.png)
+
+### Your welcome email needs only 3 things
+![Your welcome email needs only 3 things](samples/day2-infographic.png)
+
+### Do this check today
+![Do this check today](samples/day1-infographic-steps.png)
+
+## Work with me
+
+- Fiverr: https://www.fiverr.com/riazulislamrony
+- Upwork: https://www.upwork.com/freelancers/~01c86c471f392e332a
+- LinkedIn: https://www.linkedin.com/in/riazulislamrony/
+- Portfolio: https://github.com/riazulislamrony/digital-marketing-portfolio
+
+If you need social media posts designed for your business, message me through any of these links.
