@@ -8,6 +8,18 @@ On Fiverr, where I've been selling since 2020, I have a 4.9 rating from 58 clien
 
 ## Samples
 
+### One email, one job
+![One email, one job](samples/day51-infographic.png)
+
+### The "near me" search: are you showing up?
+![The "near me" search: are you showing up?](samples/day50-infographic.png)
+
+### Free tools are enough to start
+![Free tools are enough to start](samples/day48-infographic.png)
+
+### The year-end thank-you post that works
+![The year-end thank-you post that works](samples/day46-infographic.png)
+
 ### Your phone photos are good enough
 ![Your phone photos are good enough](samples/day45-infographic.png)
 
